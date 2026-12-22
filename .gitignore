@@ -1,0 +1,11 @@
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+config.py
+.DS_Store
+Openai/
+*.txt
+!README.md
